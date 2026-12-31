@@ -59,9 +59,58 @@ PHP · JavaScript · HTML · CSS · MySQL · WordPress · WooCommerce
 
 </div>
 
-## Work and writing
+## Selected work
 
-My portfolio and articles are on [engmahmoudeltorgy.com](https://engmahmoudeltorgy.com) — 20+ delivered works, and 100+ practical articles in Arabic about ERP, point of sale, e-commerce and running a business with proper systems instead of spreadsheets.
+A few delivered projects. The full portfolio — 20 projects — is on [engmahmoudeltorgy.com/portfolio](https://engmahmoudeltorgy.com/portfolio).
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://engmahmoudeltorgy.com/project_details?slug=project-6"><img src="https://engmahmoudeltorgy.com/uploads/portfolio/portfolio_1773857533_69baeafd42a0c.webp" alt="ERP system for accounting and warehouses" width="100%"></a>
+<br><strong>ERP system — accounting &amp; warehouses</strong>
+<br>Web application for accounts, inventory and warehouse operations.
+<br><a href="https://engmahmoudeltorgy.com/project_details?slug=project-6">Project details</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://pros-gaming.com/"><img src="https://engmahmoudeltorgy.com/uploads/portfolio/portfolio_1784141830_6a57d806091c1.webp" alt="Pros Gaming online store" width="100%"></a>
+<br><strong>Pros Gaming — online store</strong>
+<br>E-commerce store for electronic games.
+<br><a href="https://pros-gaming.com/">Live site</a> · <a href="https://engmahmoudeltorgy.com/project_details?slug=pros-gaming-store">Project details</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nafas-eg.com/"><img src="https://engmahmoudeltorgy.com/uploads/portfolio/portfolio_1773857492_69baead4353c2.webp" alt="Nafas perfumes website" width="100%"></a>
+<br><strong>Nafas — perfumes website</strong>
+<br>WordPress website for a premium perfumes brand in Egypt.
+<br><a href="https://nafas-eg.com/">Live site</a> · <a href="https://engmahmoudeltorgy.com/project_details?slug=project-9">Project details</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://alferascars.com/"><img src="https://engmahmoudeltorgy.com/uploads/portfolio/portfolio_1773857458_69baeab215c7d.webp" alt="Al Feras transport company website, Jordan" width="100%"></a>
+<br><strong>Al Feras Transport — Jordan</strong>
+<br>Company website for a transport business in Jordan.
+<br><a href="https://alferascars.com/">Live site</a> · <a href="https://engmahmoudeltorgy.com/project_details?slug=project-12">Project details</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://nabd-altauhr.top/"><img src="https://engmahmoudeltorgy.com/uploads/portfolio/portfolio_1773857501_69baeaddcb022.webp" alt="Nabd Al-Tuhr cupping centre website, Saudi Arabia" width="100%"></a>
+<br><strong>Nabd Al-Tuhr — Saudi Arabia</strong>
+<br>Website for a cupping therapy centre in Saudi Arabia.
+<br><a href="https://nabd-altauhr.top/">Live site</a> · <a href="https://engmahmoudeltorgy.com/project_details?slug=project-8">Project details</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://helwancables.com/"><img src="https://engmahmoudeltorgy.com/uploads/portfolio/portfolio_1773857544_69baeb0812529.webp" alt="Helwan electric wires company website" width="100%"></a>
+<br><strong>Helwan Electric Wires</strong>
+<br>Company website for an electric cables manufacturer.
+<br><a href="https://helwancables.com/">Live site</a> · <a href="https://engmahmoudeltorgy.com/project_details?slug=project-5">Project details</a>
+</td>
+</tr>
+</table>
+
+## Writing
+
+100+ practical articles in Arabic about ERP, point of sale, e-commerce and running a business with proper systems instead of spreadsheets, published on [engmahmoudeltorgy.com](https://engmahmoudeltorgy.com).
 
 ## Contact
 
