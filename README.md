@@ -11,6 +11,8 @@ Veronica Tech / KeronixTech — Tanta, Egypt
 &nbsp;&nbsp;
 <a href="https://www.facebook.com/VeronicaSoftwareEG" title="Facebook"><img src="https://cdn.simpleicons.org/facebook/1877F2" width="30" height="30" alt="Facebook"></a>
 &nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/mahmoud-eltorgy/" title="LinkedIn"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="30" height="30" alt="LinkedIn"></a>
+&nbsp;&nbsp;
 <a href="https://wa.me/201157129983" title="WhatsApp"><img src="https://cdn.simpleicons.org/whatsapp/25D366" width="30" height="30" alt="WhatsApp"></a>
 &nbsp;&nbsp;
 <a href="https://github.com/mahmoudmano-tech" title="GitHub"><img src="https://cdn.simpleicons.org/github/6E7681" width="30" height="30" alt="GitHub"></a>
@@ -116,5 +118,6 @@ A few delivered projects. The full portfolio — 20 projects — is on [engmahmo
 
 - Website: [engmahmoudeltorgy.com](https://engmahmoudeltorgy.com)
 - Facebook: [Veronica Tech](https://www.facebook.com/VeronicaSoftwareEG)
+- LinkedIn: [Mahmoud Eltorgy](https://www.linkedin.com/in/mahmoud-eltorgy/)
 - WhatsApp: [chat directly](https://wa.me/201157129983)
 - Based in Tanta, Gharbia, Egypt — working with clients in Egypt and the Gulf
